@@ -4,10 +4,13 @@ I’m a final-year CS PhD candidate at the University of Wisconsin-Madison, advi
 
 I also collaborate closely with [Allegra LeGrande](https://science.gsfc.nasa.gov/sci/bio/allegra.n.legrande) at [NASA GISS](https://www.giss.nasa.gov). Through recent research appointments and the [Climate Change Research Initiative](https://science.nasa.gov/earth-science/early-career-opportunities/climate-change-research-initiative/), I designed GeoDES, a custom diffusion model to simulate the evolution of extreme cyclonic storms. Additionally, I worked with Michael Hendrickson at GISS to design agentic LLM frameworks that enable conversational, large-scale analysis of Earth system datasets.
 
-I will be defending my dissertation in the fall and am actively seeking full-time R&D and postdoctoral positions. Feel free to contact me at [cromp@wisc.edu](mailto:cromp@wisc.edu) if you’d like to chat!
+This December, I will be joining [Libby Barnes'](https://www.bu.edu/cds-faculty/profile/elizabeth-a-barnes/) [group](https://barnes-research.com) at Boston University, where I will be developing novel ML capabilities to improve Earth systems modeling!
+
+Feel free to contact me at [cromp@wisc.edu](mailto:cromp@wisc.edu) if you’d like to chat!
 
 
 ## Recent News
+- **September 2026**: Thrilled to announce that I will be joining [Libby Barnes'](https://www.bu.edu/cds-faculty/profile/elizabeth-a-barnes/) [group](https://barnes-research.com) as a postdoctoral associate at Boston University! Looking forward to developing novel ML that enables modeling one of the most complex systems: the Earth's atmosphere!
 - **July 2026**: The GeoDES manuscript is [now on arXiv](https://arxiv.org/abs/2607.19522)!
 - **May 2026**: The University of Wisconsin-Madison's Center for High Throughput Computing (CHTC) published a [user story](https://chtc.cs.wisc.edu/sonia-cromp-filling-gap-of-ai.html) on my work. **Big shoutout to CHTC** for being such a massive help to my research with their cutting-edge GPU Lab!
 - **January 2026: Thrilled to learn that Tabby has recieved the [J2C](https://medium.com/@TmlrOrg/tmlr-joins-neurips-icml-iclr-journal-to-conference-track-937a898eab3d) certification from TMLR!** I look forward to presenting Tabby at ICLR 2026 in the J2C track!
@@ -19,7 +22,7 @@ I will be defending my dissertation in the fall and am actively seeking full-tim
 **Geospatial Diffusion-based Evolution Synthesis (GeoDES) for Storm-Centered Weather Augmentation**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Youran Wang, Grace Kisslinger, Frederic Sala, James Booth, Allegra LeGrande<br>
 *2025 Meeting of the American Meteorological Society (AMS)* <br>
-*Under Review at Transactions on Machine Learning Research (TMLR) 2026* [(ArXiv)](https://arxiv.org/abs/2607.19522) and [(codebase)](https://github.com/soCromp/geodes)
+[(ArXiv)](https://arxiv.org/abs/2607.19522) and [(codebase)](https://github.com/soCromp/geodes)
 
 **Tabby: A Language Model Architecture for Tabular and Structured Data Synthesis**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Catherine Cao, Mohammed Alkhudhayri, Samuel Guo, Nicholas Roberts, Frederic Sala<br>
