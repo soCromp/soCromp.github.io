@@ -19,9 +19,13 @@ Feel free to contact me at [cromp@wisc.edu](mailto:cromp@wisc.edu) if you’d li
 
 ## Publications
 
-**Geospatial Diffusion-based Evolution Synthesis (GeoDES) for Storm-Centered Weather Augmentation**<br>
+**StruggleTab: A Challenging Benchmark for Tabular Synthesis Models**<br>
+*Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Garv Pundir, Frederic Sala<br>
+*Under Review at ICLR 2027*
+
+**Geospatial Diffusion-based Evolution Synthesis (GeoDES) for Augmentation of Location-Sparse Phenomena**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Youran Wang, Grace Kisslinger, Frederic Sala, James Booth, Allegra LeGrande<br>
-*2025 Meeting of the American Meteorological Society (AMS)* <br>
+*Under Review at ICLR 2027*. *2025 Meeting of the American Meteorological Society (AMS)* <br>
 [(ArXiv)](https://arxiv.org/abs/2607.19522) and [(codebase)](https://github.com/soCromp/geodes)
 
 **Tabby: A Language Model Architecture for Tabular and Structured Data Synthesis**<br>
