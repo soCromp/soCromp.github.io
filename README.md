@@ -25,39 +25,39 @@ Feel free to contact me at [cromp@wisc.edu](mailto:cromp@wisc.edu) if you’d li
 **Geospatial Diffusion-based Evolution Synthesis (GeoDES) for Augmentation of Location-Sparse Phenomena**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Youran Wang, Grace Kisslinger, Frederic Sala, James Booth, Allegra LeGrande<br>
 *2025 Meeting of the American Meteorological Society (AMS)* <br>
-[ArXiv](https://arxiv.org/abs/2607.19522) and [Codebase](https://github.com/soCromp/geodes)
+[Paper](https://arxiv.org/abs/2607.19522) and [Codebase](https://github.com/soCromp/geodes)
 
 **Tabby: A Language Model Architecture for Tabular and Structured Data Synthesis**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Catherine Cao, Mohammed Alkhudhayri, Samuel Guo, Nicholas Roberts, Frederic Sala<br>
 *Transactions in Machine Learning Research (TMLR) 2026*<br>
 *[Awarded J2C Certification ~ Top 10% of Accepted Papers](https://medium.com/@TmlrOrg/tmlr-joins-neurips-icml-iclr-journal-to-conference-track-937a898eab3d)*<br>
-[ArXiv](https://arxiv.org/abs/2503.02152), [Blog](https://namburisrinath.medium.com/tabby-tabular-adaptation-for-language-models-c2b9a18a79ed) and [Codebase](https://github.com/soCromp/tabby)
+[Paper](https://arxiv.org/abs/2503.02152), [Blog](https://namburisrinath.medium.com/tabby-tabular-adaptation-for-language-models-c2b9a18a79ed) and [Codebase](https://github.com/soCromp/tabby)
 
 **Pretrained Hybrids with MAD Skills**<br>
 Nicholas Roberts, Samuel Guo, Zhiqi Gao, Satya Sai Srinath Namburi GNVV, *Sonia Cromp*, Chengjun Wu, Chengyu Duan, Frederic Sala<br>
-*COLM 2025* <br>[ArXiv](https://arxiv.org/abs/2406.00894)
+*COLM 2025* <br>[Paper](https://arxiv.org/abs/2406.00894)
 
 **Climate PAL: Enhancing Accessibility of Climate Model Data through Conversational AI**<br>
 *Sonia Cromp*, Behrad Rabiei, Maxwell Elling, Alexander Herron, Michael Hendrickson<br>
 *2024 Meeting of the American Geophysical Union (AGU24)<br>
 NeurIPS 2024 CCAI Workshop on Tackling Climate Change with Machine Learning<br>
-NeurIPS 2024 Workshop on Machine Learning and the Physical Sciences <br>[Link](https://ml4physicalsciences.github.io/2024/files/NeurIPS_ML4PS_2024_14.pdf)*
+NeurIPS 2024 Workshop on Machine Learning and the Physical Sciences <br>[Paper](https://ml4physicalsciences.github.io/2024/files/NeurIPS_ML4PS_2024_14.pdf)*
 
 **OTTER: Effortless Label Distribution Adaptation of Zero-shot Models**<br>
 Changho Shin, Jitian Zhao, *Sonia Cromp*, Harit Vishwakarma, Frederic Sala<br>
-*NeurIPS 2024 <br>[ArXiv](https://arxiv.org/abs/2404.08461)*
+*NeurIPS 2024 <br>[Paper](https://arxiv.org/abs/2404.08461)*
 
 **The Credential is Not Enough: Combining Honeypots and Fake Credentials for Cyber-Defense**<br>
 *Sonia Cromp*, Mark Bilinski, Ryan Gabrys, Frederic Sala<br>
-*GameSec 2023 <br>[Link](https://gamesec-conf.org/2023/3.pdf)*
+*GameSec 2023 <br>[Paper](https://gamesec-conf.org/2023/3.pdf)*
 
 **Mitigating Source Bias for Fairer Weak Supervision**<br>
 Changho Shin, *Sonia Cromp*, Dyah Adila, Frederic Sala<br>
-*NeurIPS 2023 <br>[ArXiv](https://arxiv.org/abs/2303.17713)*
+*NeurIPS 2023 <br>[Paper](https://arxiv.org/abs/2303.17713)*
 
 **Geometry-Aware Adaptation for Pretrained Models**<br>
 Nicholas Roberts, Xintong Li, Dyah Adila, *Sonia Cromp*, Tzu-Heng Huang, Jitian Zhao, Frederic Sala<br>
-*NeurIPS 2023 <br>[ArXiv](https://arxiv.org/abs/2307.12226)*
+*NeurIPS 2023 <br>[Paper](https://arxiv.org/abs/2307.12226)*
 
 **Causal Omnivore: Fusing Noisy Estimates of Spurious Correlations**<br>
 Dyah Adila, *Sonia Cromp*, Sicheng Mo, Frederic Sala<br>
@@ -65,7 +65,7 @@ Dyah Adila, *Sonia Cromp*, Sicheng Mo, Frederic Sala<br>
 
 **Essay Revision and Corresponding Grade Change as Captured by Text Similarity and Revision Purposes**<br>
 *Sonia Cromp*, Diane Litman<br>
-*EDM 2021 Workshop for Undergraduates <br>[Link](https://drive.google.com/file/d/1dX2ZoC17dTsWt-nY7VHXHIYIXO9__aLN/view) <br>*
+*EDM 2021 Workshop for Undergraduates <br>[Paper](https://drive.google.com/file/d/1dX2ZoC17dTsWt-nY7VHXHIYIXO9__aLN/view) <br>*
 Best Paper Award
 
 **Relaxed Skiplist for Concurrent Priority Queues**<br>
