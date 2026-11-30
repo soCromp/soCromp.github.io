@@ -19,18 +19,19 @@ Feel free to contact me at [cromp@wisc.edu](mailto:cromp@wisc.edu) if you’d li
 
 **StruggleTab: A Challenging Benchmark for Tabular Synthesis Models**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Garv Pundir, Frederic Sala<br>
-*Under Review at TMLR 2027*
+*Under Review at TMLR 2027*<br>
+[(Codebase)](https://github.com/soCromp/struggletab)
 
 **Geospatial Diffusion-based Evolution Synthesis (GeoDES) for Augmentation of Location-Sparse Phenomena**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Youran Wang, Grace Kisslinger, Frederic Sala, James Booth, Allegra LeGrande<br>
 *2025 Meeting of the American Meteorological Society (AMS)* <br>
-[(ArXiv)](https://arxiv.org/abs/2607.19522) and [(codebase)](https://github.com/soCromp/geodes)
+[(ArXiv)](https://arxiv.org/abs/2607.19522) and [(Codebase)](https://github.com/soCromp/geodes)
 
 **Tabby: A Language Model Architecture for Tabular and Structured Data Synthesis**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Catherine Cao, Mohammed Alkhudhayri, Samuel Guo, Nicholas Roberts, Frederic Sala<br>
 *Transactions in Machine Learning Research (TMLR) 2026*<br>
 *[Awarded J2C Certification ~ Top 10% of Accepted Papers](https://medium.com/@TmlrOrg/tmlr-joins-neurips-icml-iclr-journal-to-conference-track-937a898eab3d)*<br>
-[ArXiv](https://arxiv.org/abs/2503.02152), [blog](https://namburisrinath.medium.com/tabby-tabular-adaptation-for-language-models-c2b9a18a79ed) and [codebase](https://github.com/soCromp/tabby)
+[ArXiv](https://arxiv.org/abs/2503.02152), [Blog](https://namburisrinath.medium.com/tabby-tabular-adaptation-for-language-models-c2b9a18a79ed) and [Codebase](https://github.com/soCromp/tabby)
 
 **Pretrained Hybrids with MAD Skills**<br>
 Nicholas Roberts, Samuel Guo, Zhiqi Gao, Satya Sai Srinath Namburi GNVV, *Sonia Cromp*, Chengjun Wu, Chengyu Duan, Frederic Sala<br>
