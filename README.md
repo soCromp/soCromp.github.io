@@ -1,31 +1,29 @@
 ## About Me
 
-I’m a final-year CS PhD candidate at the University of Wisconsin-Madison, advised by [Fred Sala](https://pages.cs.wisc.edu/~fredsala/). My research centers on designing robust foundation models for dynamical systems, with a particular focus on generative modeling for rare events, tabular machine learning and low-data environments.
+I'm a recently defended CS PhD from the University of Wisconsin-Madison, where I was advised by [Fred Sala](https://pages.cs.wisc.edu/~fredsala/). My research centers on designing robust foundation models for dynamical systems, with a particular focus on generative modeling for rare and low-data events across tabular, geospatial and structured modalities.
 
 I also collaborate closely with [Allegra LeGrande](https://science.gsfc.nasa.gov/sci/bio/allegra.n.legrande) at [NASA GISS](https://www.giss.nasa.gov). Through recent research appointments and the [Climate Change Research Initiative](https://science.nasa.gov/earth-science/early-career-opportunities/climate-change-research-initiative/), I designed GeoDES, a custom diffusion model to simulate the evolution of extreme cyclonic storms. Additionally, I worked with Michael Hendrickson at GISS to design agentic LLM frameworks that enable conversational, large-scale analysis of Earth system datasets.
-
-This December, I will be joining [Libby Barnes'](https://www.bu.edu/cds-faculty/profile/elizabeth-a-barnes/) [group](https://barnes-research.com) at Boston University, where I will be developing novel ML capabilities to improve Earth systems modeling!
 
 Feel free to contact me at [cromp@wisc.edu](mailto:cromp@wisc.edu) if you’d like to chat!
 
 
 ## Recent News
-- **September 2026**: Thrilled to announce that I will be joining [Libby Barnes'](https://www.bu.edu/cds-faculty/profile/elizabeth-a-barnes/) [group](https://barnes-research.com) as a postdoctoral associate at Boston University! Looking forward to developing novel ML that enables modeling one of the most complex systems: the Earth's atmosphere!
+- **October 2026: Successfully defended my PhD dissertation in Computer Sciences at the University of Wisconsin-Madison!**
 - **July 2026**: The GeoDES manuscript is [now on arXiv](https://arxiv.org/abs/2607.19522)!
 - **May 2026**: The University of Wisconsin-Madison's Center for High Throughput Computing (CHTC) published a [user story](https://chtc.cs.wisc.edu/sonia-cromp-filling-gap-of-ai.html) on my work. **Big shoutout to CHTC** for being such a massive help to my research with their cutting-edge GPU Lab!
-- **January 2026: Thrilled to learn that Tabby has recieved the [J2C](https://medium.com/@TmlrOrg/tmlr-joins-neurips-icml-iclr-journal-to-conference-track-937a898eab3d) certification from TMLR!** I look forward to presenting Tabby at ICLR 2026 in the J2C track!
-- **December 2025: Tabby, my LLM-based approach to tabular and structured data synthesis, [was just accepted to TMLR!](https://openreview.net/forum?id=b9FPVnb0Bn)** 🎉
+- **January 2026: Thrilled to learn that Tabby has received the [J2C](https://medium.com/@TmlrOrg/tmlr-joins-neurips-icml-iclr-journal-to-conference-track-937a898eab3d) certification from TMLR!** I look forward to presenting Tabby at ICLR 2026 in the J2C track! 🎉
+- **December 2025**: Tabby, my LLM-based approach to tabular and structured data synthesis, [was just accepted to TMLR!](https://openreview.net/forum?id=b9FPVnb0Bn) 
 
 
 ## Publications
 
 **StruggleTab: A Challenging Benchmark for Tabular Synthesis Models**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Garv Pundir, Frederic Sala<br>
-*Under Review at ICLR 2027*
+*Under Review at TMLR 2027*
 
 **Geospatial Diffusion-based Evolution Synthesis (GeoDES) for Augmentation of Location-Sparse Phenomena**<br>
 *Sonia Cromp*, Satya Sai Srinath Namburi GNVV, Youran Wang, Grace Kisslinger, Frederic Sala, James Booth, Allegra LeGrande<br>
-*Under Review at ICLR 2027*. *2025 Meeting of the American Meteorological Society (AMS)* <br>
+*2025 Meeting of the American Meteorological Society (AMS)* <br>
 [(ArXiv)](https://arxiv.org/abs/2607.19522) and [(codebase)](https://github.com/soCromp/geodes)
 
 **Tabby: A Language Model Architecture for Tabular and Structured Data Synthesis**<br>
